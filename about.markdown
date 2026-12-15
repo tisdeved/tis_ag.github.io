@@ -24,3 +24,5 @@ I like building things to understand them. I follow a structured study plan, pra
 ### Where I'm headed
 
 My next goal is to build and deploy machine learning projects end to end, from cleaning data and training a model to putting it online where anyone can try it.
+
+File was updated for the last depsecops assignment!!
